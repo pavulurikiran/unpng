@@ -1,0 +1,28 @@
+[build-system]
+requires = ["maturin>=1.9.3,<2"]
+build-backend = "maturin"
+
+[project]
+name = "unpng"
+version = "0.1.0"
+description = "Find the JPEG hidden inside a PNG and store that instead, with every pixel identical"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Pavuluri Kiran" }]
+keywords = ["png", "jpeg", "lossless", "compression", "image-datasets", "training-data"]
+requires-python = ">=3.9"
+dependencies = ["numpy", "pillow"]
+
+[project.optional-dependencies]
+parquet = ["pyarrow"]
+
+[project.urls]
+Repository = "https://github.com/pavulurikiran/unpng"
+Issues = "https://github.com/pavulurikiran/unpng/issues"
+
+[project.scripts]
+unpng = "unpng.__main__:main"
+
+[tool.maturin]
+python-source = "python"
+module-name = "unpng._unpng"

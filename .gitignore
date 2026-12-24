@@ -1,0 +1,6 @@
+target/
+__pycache__/
+*.egg-info/
+dist/
+lossless-sizes.json
+.pytest_cache/
