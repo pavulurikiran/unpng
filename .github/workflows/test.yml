@@ -13,7 +13,7 @@ jobs:
         os: [ubuntu-latest, windows-latest, macos-latest]
         python: ["3.13"]
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-22.04 # newer images no longer offer Python 3.9
             python: "3.9"
     runs-on: ${{ matrix.os }}
     timeout-minutes: 30
