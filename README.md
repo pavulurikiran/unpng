@@ -8,8 +8,7 @@ When a training pipeline loads a JPEG and saves the pixels as PNG, the file grow
 so the original JPEG data can be calculated back. unpng does that, decodes the result, compares every pixel, and keeps the PNG if anything differs.
 
 ```bash
-# not on PyPI yet: this builds it from source and needs Rust (https://rustup.rs)
-pip install "unpng[parquet] @ git+https://github.com/pavulurikiran/unpng"
+pip install "unpng[parquet]"
 
 unpng scan  train-00000.parquet folder/       # what would I save? writes nothing
 unpng convert train-00000.parquet out.parquet # rewrites the image columns, keeps everything else
